@@ -1,0 +1,87 @@
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: gray;
+  font-family: "Poppins", sans-serif;
+    }
+
+.container {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+button {
+  border: none;
+  background-color: deepskyblue;
+  box-shadow: 0px 0px 10px;
+  font-size: 24px;
+  padding: 16px;
+  margin-left: 16px;
+  margin-left: 10px;
+  height: 65px;
+  color: #222222;
+  font-weight: 600;
+  margin-top: 10px;
+  border-radius: 8px;
+  transition: 0.25s ease-in-out;
+}
+
+button:hover {
+  background-color: goldenrod;
+  color: white;
+}
+
+input {
+  border: none;
+  background-color: #eaeaea;
+  color: #222222;
+  border-radius: 8px;
+  margin-top: 10px;
+  width: 70%;
+  font-size: 20px;
+  transition: 0.25s ease-in-out;
+}
+
+input:focus:hover {
+  box-shadow: 0px 0px 15px aqua;
+}
+
+.footer,
+footer {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-size: 15px;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+  position: relative;
+  top: -100px;
+  transition: 0.25s ease-in-out;
+}
+
+.link:hover {
+    text-shadow: brown;
+    color: brown;
+}
+
+
